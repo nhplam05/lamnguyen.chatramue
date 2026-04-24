@@ -1,0 +1,281 @@
+
+:root{
+    --red:#b42629;
+    --gold:#f3c98b;
+    --cream:#fff7ef;
+}
+
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0.5px 40px;
+    background:white;
+}
+.logo img{
+    height: 150px;
+    width:auto;
+}
+
+.navbar nav a{
+    margin:0 15px;
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+}
+
+.contact-btn{
+    background:var(--red);
+    color:#f3c98b;
+    border:none;
+    padding:12px 18px;
+    font-weight:bold;
+}
+
+.hero {
+  height: 90vh;
+  background-image: url("../AI/Gemini/Gemini_Generated_Image_rv5iffrv5iffrv5i.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+}
+
+.hero-text h1{
+    font-size:60px;
+    color:var(--red);
+    -webkit-text-stroke: 0.3px var(--gold)
+}
+
+.hero-buttons button{
+    margin-right:15px;
+    padding:14px 22px;
+    font-weight:bold;
+    border:none;
+}
+
+.btn-red{
+    background:var(--red);
+    color:white;
+}
+
+.btn-gold{
+    background:var(--gold);
+}
+
+
+.story{
+    background:var(--gold);
+    padding:40px;
+    text-align:center;
+}
+.story p{
+    color: black;
+}
+
+.menu-preview{
+    padding:90px;
+    text-align:center;
+}
+.menu-preview p{
+    color: black;
+}
+.menu-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 cột */
+    gap: 40px;
+    justify-items: center;
+}
+.card{
+    width:250px;
+    text-align: center;
+}
+
+.card img{
+    width:100%;
+}
+
+.contact{
+    background:var(--red);
+    color:white;
+    text-align:center;
+    padding: 5px;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+}
+
+.menu-page, .about-page, .locations-page{
+    padding:80px;
+    text-align:center;
+}
+.about-page{
+    background: var(--red); 
+    padding: 80px;
+    text-align: center;
+}
+.about-page h1 {
+    color: var(--gold);
+    font-size: 40px;
+}
+.about-page p{
+    color: white;
+}
+.locations-page h1{
+    color:black;
+    font-size:40px;
+}
+.locations-page h3{
+    color: var(--gold);
+    font-size: 20px;
+}
+
+.menu-page h1{
+    color: var(--gold);
+    font-size: 40px;
+}
+.menu-page h3, p{
+    color: var(--gold)
+}
+
+.location-box{
+    margin:30px auto;
+    padding:50px;
+    width:450px;
+    background:var(--red);
+}
+
+.tagline{
+    background: var(--gold);
+    padding: 20px 80px; 
+}
+
+.tagline h2{
+    margin: 0;
+    color: var(--red);
+    font-size: 22px;
+    text-align: left;   
+}
+
+.menu-container{
+    background: var(--red);
+    padding: 50px;
+    border-radius: 12px;
+    width: 80%;
+    margin: 0 auto;
+}
+/* CONTACT PAGE */
+.contact-page{
+    padding: 80px 0;
+}
+
+.contact-container{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+/* LEFT */
+.contact-info{
+    width: 300px;
+}
+
+.contact-info h1{
+    color: var(--red);
+}
+.contact-info p{
+    color: black;
+}
+
+/* RIGHT */
+.contact-form{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form h2{
+    color: var(--red);
+}
+
+.contact-form input,
+.contact-form textarea{
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.contact-form textarea{
+    height: 100px;
+}
+
+.contact-form button{
+    background: var(--red);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+/* ===== TABLET ===== */
+@media (max-width: 768px){
+    .menu-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .navbar{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .hero-text h1{
+        font-size:40px;
+    }
+    .tagline h2{
+        width: 90%;
+    }
+    .menu-container{
+        width: 90%;
+    }
+}
+/* ===== MOBILE ===== */
+@media (max-width: 480px){
+    .menu-grid{
+        grid-template-columns: 1fr;
+    }
+    .navbar{
+        flex-direction: column;
+        align-items: center;
+    }
+    .navbar nav{
+        display:flex;
+        flex-direction: column;
+        gap:10px;
+    }
+    .hero{
+        padding-left:20px;
+    }
+    .hero-text h1{
+        font-size:28px;
+    }
+    .tagline h2{
+        width: 95%;
+        font-size:18px;
+    }
+    .menu-container{
+        width: 95%;
+        padding:20px;
+    }
+    .location-box{
+        width: 90%;
+    }
+}
